@@ -123,18 +123,8 @@ h2 {
 }
 
 /* Embedded video (About Us page) */
-.video {
-  max-width: 800px;
-  aspect-ratio: 16 / 9;
-  background-color: #000000;
-  border-radius: 8px;
-  overflow: hidden;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
-}
-
-.video iframe {
-  width: 100%;
-  height: 100%;
+iframe {
+  max-width: 100%;
   border: 0;
 }
 
@@ -226,21 +216,14 @@ footer {
 
 /* Home page background image */
 body.home {
-  background-image: linear-gradient(rgba(11, 61, 92, 0.55), rgba(11, 61, 92, 0.55)),
-    url("images/network-cables.png");
+  background-image: url("images/network-cables-dark.png");
   background-size: cover;
   background-position: center;
-  background-attachment: fixed;
 }
 
 body.home header h1 {
   font-family: "Arial Black", Arial, Helvetica, sans-serif;
-  font-weight: 900;
-  letter-spacing: 1px;
-}
-
-body.home .hero {
-  background-color: rgba(220, 235, 245, 0.92);
+  font-weight: bold;
 }
 
 body.home footer {
@@ -268,10 +251,6 @@ body.home footer {
   .grid,
   .contact-layout {
     grid-template-columns: 1fr;
-  }
-
-  body.home {
-    background-attachment: scroll;
   }
 
   th,
