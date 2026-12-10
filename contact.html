@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Structuring Connections | Contact</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Structuring Connections</h1>
+    <p>Network Engineering &amp; Consulting Services</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="models.html">Network Models</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html" class="current">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h2>Contact Us</h2>
+
+    <div class="contact-layout">
+      <section>
+        <h3>Contact Information</h3>
+        <p><strong>Structuring Connections</strong><br>
+          1546 Harping RD<br>
+          Suite 200<br>
+          Towson, MD 21204</p>
+        <p><strong>Phone:</strong> 240-672-9859</p>
+        <p><strong>Email:</strong> info@structuringconnections.com</p>
+        <p><strong>Hours:</strong><br>
+          Monday - Friday: 8:00 AM - 6:00 PM<br>
+          Saturday: 9:00 AM - 1:00 PM</p>
+      </section>
+
+      <section>
+        <h3>Request Information</h3>
+        <form method="post" action="https://webdevbasics.net/scripts/javajam8.php">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="Name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="Email" required>
+
+          <label for="address">Address</label>
+          <input type="text" id="address" name="Address" required>
+
+          <label for="service">Service</label>
+          <select id="service" name="Service" required>
+            <option value="">-- Select a Service --</option>
+            <option value="Structured Cabling">Structured Cabling</option>
+            <option value="Wireless Installation">Wireless Installation</option>
+            <option value="Network Security">Network Security</option>
+            <option value="Switch and Router Configuration">Switch &amp; Router Configuration</option>
+            <option value="Network Monitoring">Network Monitoring</option>
+            <option value="Network Consulting">Network Consulting</option>
+          </select>
+
+          <label for="model">Network Model</label>
+          <select id="model" name="Network_Model" required>
+            <option value="">-- Select a Network Model --</option>
+            <option value="Starter Network">Starter Network</option>
+            <option value="Business Network">Business Network</option>
+            <option value="Enterprise Network">Enterprise Network</option>
+          </select>
+
+          <input type="submit" value="Submit">
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Structuring Connections. All rights reserved.</p>
+  </footer>
+</body>
+</html>
